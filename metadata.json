@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Sharing Dashboard",
+  "description": "A dark-themed, secure portfolio sharing dashboard with viewer and admin access levels, performance charts, and live Finnhub stock price integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
